@@ -5,15 +5,16 @@
 [![NumPy](https://img.shields.io/badge/NumPy-arrays-013243.svg)](https://numpy.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-data%20analysis-150458.svg)](https://pandas.pydata.org/)
 
-This repository contains small, hands-on projects developed while learning Python and data analysis. The notebooks cover NumPy operations, customer segmentation, and the preparation and exploration of Bengaluru housing data. Each project focuses on practicing core concepts rather than providing a production-ready application.
+This repository contains small, hands-on projects developed while learning Python and data analysis. The notebooks explore housing, Netflix, performance, and sales data. Each project focuses on practising core concepts rather than providing a production-ready application.
 
 ## Projects
 
 | Notebook | Overview | Data and scope |
 | --- | --- | --- |
-| [Customer Segmentation](./Customer%20Segmentation.ipynb) | Creates sample transactions, calculates Recency, Frequency, and Monetary metrics, assigns quartile scores, and groups customers into simple segments. | Generates random transaction data in the notebook; no external dataset is needed. |
-| [NumPy Stocks Analysis](./Numpy%20Stocks%20Analysis.ipynb) | Practices NumPy broadcasting, filtering, aggregation, reshaping, and finding maximum values using sample stock-price and sales arrays. | Uses values defined in the notebook; it does not fetch live market data or provide investment advice. |
 | [Housing Data Analysis](./Housing%20Data%20Analysis.ipynb) | Cleans and explores Bengaluru housing data, engineers features, handles location categories, and filters several types of outliers. | Uses the included [`Bengaluru_House_Data.csv`](./Bengaluru_House_Data.csv) dataset. |
+| [Netflix Data Analysis](./Netflix%20Data%20Analysis.ipynb) | Cleans and explores Netflix titles, including trends over time, genres, and countries. | Uses the Netflix titles dataset. |
+| [Performance Analysis](./Performance%20Analysis.ipynb) | Explores student performance data. | Uses the student performance dataset. |
+| [Sales Analysis](./Sales%20Analysis.ipynb) | Explores sales data. | Uses the Superstore dataset. |
 
 ## Getting started
 
@@ -22,8 +23,8 @@ You will need Python 3 and Jupyter Notebook (or an editor that supports `.ipynb`
 1. Clone the repository and move into its directory:
 
    ```bash
-   git clone https://github.com/pradeepprathibha98-cloud/Data-Analysis-Mini-Projects.git
-   cd Data-Analysis-Mini-Projects
+   git clone https://github.com/Pradeep-PV/EDA-mini-Projects.git
+   cd EDA-mini-Projects
    ```
 
 2. Create and activate a virtual environment:
@@ -56,18 +57,8 @@ You will need Python 3 and Jupyter Notebook (or an editor that supports `.ipynb`
    jupyter notebook
    ```
 
-The RFM and stock-market notebooks can be run with their built-in sample data. The housing notebook reads the included `Bengaluru_House_Data.csv` file from the project root.
+The notebooks use the datasets included in the repository. Run them from the repository directory so relative file paths resolve.
 
 ## Repository structure
 
-```text
-.
-├── .gitignore
-├── Bengaluru_House_Data.csv
-├── Customer Segmentation.ipynb
-├── Housing Data Analysis.ipynb
-├── Numpy Stocks Analysis.ipynb
-└── README.md
-```
-
-The notebooks are educational exercises. In particular, the stock-market notebook uses illustrative arrays, and the housing notebook performs data preparation and exploration rather than training a complete price-prediction model.
+The repository contains the notebooks, their CSV datasets, and this README.
